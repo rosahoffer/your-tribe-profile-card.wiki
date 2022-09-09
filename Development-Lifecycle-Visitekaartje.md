@@ -9,12 +9,12 @@ Bij het ontwerpen van mijn visitekaartje heb ik in de ontwerpfase verschillende 
 
 * Hiervoor heb ik eerst één uitgebreide schets gemaakt. Bij deze schets ben ik vooral gaan kijken hoe ik het moet bouwen. (Zie de bijlage hieronder)
 
-[HPSCAN_2022090911385111_2022-09-09_113938546.pdf](https://github.com/rosahoffer/your-tribe-profile-card/files/9535098/HPSCAN_2022090911385111_2022-09-09_113938546.pdf)
+![schets-1-visitekaartje](https://user-images.githubusercontent.com/112861375/189344246-8f84eab1-6a55-4431-9169-cd3401b93b4a.png)
 
 * Bij schets twee ben ik gaan kijken naar de visuele hiërarchie van het visitekaartje. Of simpeler gezegd de “vormgeving”. Hiervoor heb ik acht verschillende schetsen gemaakt. (Zie de bijlage hieronder)
 
-[HPSCAN_2022090911361051_2022-09-09_113658583.pdf](https://github.com/rosahoffer/your-tribe-profile-card/files/9535100/HPSCAN_2022090911361051_2022-09-09_113658583.pdf)
-[HPSCAN_20220909113739951_2022-09-09_113827532.pdf](https://github.com/rosahoffer/your-tribe-profile-card/files/9535101/HPSCAN_20220909113739951_2022-09-09_113827532.pdf)
+![schets-3-visitekaartje](https://user-images.githubusercontent.com/112861375/189344253-6043a5e9-617a-4366-926c-33324d10fb65.png)
+![schets-2-visitekaartje](https://user-images.githubusercontent.com/112861375/189344241-35944b2c-4819-4499-8440-f2e3c0027c04.png)
 
 ## ~ Bouwen
 
